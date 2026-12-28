@@ -2084,7 +2084,6 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp)** - 15 skills for read-only search, product cards, seller details, reviews, and cross-marketplace price comparison across 12 Russian and Chinese marketplaces without API keys
 - **[everyinfra/everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins)** - Public data from 100+ platforms, web search, CAPTCHA solving
 - **[iart-ai/motion-skills](https://github.com/iart-ai/motion-skills)** - Motion graphics and video skills: kinetic type, charts, explainers
-- - **[yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)** - 87 creative skills for motion graphics, videos, decks, and visuals.
 - **[bloom-directory/bloom](https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom)** - Financial harness for agents: payments, trades, wallets, passkey approvals
 - **[ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift)** - Quantitative stock screener across seven exchanges with filing guardrails
 - **[CSS-Electronics/cansub-reverse-engineering](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering)** - Reverse engineer CAN bus signals into DBC files
@@ -2125,6 +2124,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[kiselas/motion-kit](https://github.com/kiselas/every-frame-is-code)** - Code-drawn films, explainers and vertical shorts rendered to MP4
 - **[Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery)** - Self-evolving visual taste memory for scientific plotting
 - **[KINGSTON-115/pid-tuning](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning)** - Analyze PID response logs and check proposed gain changes
+- - **[yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)** - 87 creative skills for motion graphics, videos, decks, and visuals.
 
 </details>
 
