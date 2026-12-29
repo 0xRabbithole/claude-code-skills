@@ -1947,6 +1947,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[abhijeeth12/igotchu](https://github.com/abhijeeth12/igotchu)** - Evidence-gated security, SEO, and production-readiness audit skill
 - **[LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** - Spec-driven agent workflows with independent adversarial code review
 - **[pnetcloud/plex](https://github.com/pnetcloud/plex-ai)** - Coordinate coding agents across Codex, Claude Code and Antigravity
+- **[aw3703/llm-json-healer](https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer)** - Zero-token deterministic repair for truncated, markdown-fenced, or malformed LLM JSON outputs in TypeScript and Python
+- **[aw3703/zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard)** - Local zero-dependency PII/secret prompt scanner & redactor plus RFC-0002 hedged TTFT stream racing for any LLM endpoint
 
 </details>
 
