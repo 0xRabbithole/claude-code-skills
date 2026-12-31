@@ -1956,6 +1956,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[froala/froala-uploads-and-storage](https://github.com/froala/froala-skills/tree/master/skills/froala-uploads-and-storage)** - Implement secure uploads with server SDKs and cloud storage.
 - **[sao-coding/sightline](https://github.com/sao-coding/sightline/tree/main/skills/sightline)** - Screenshot Windows windows, map coordinates, measure process resources
 - **[kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui/tree/main/plugins/kokonutui/skills/kokonutui)** - Find and install React UI and AI chat components
+- **[aw3703/llm-json-healer](https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer)** - Repair malformed JSON locally in Python or TypeScript
+- **[aw3703/zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard)** - Redact secrets locally before sending model requests
 
 </details>
 
