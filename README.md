@@ -2139,6 +2139,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[fournarin/claymation](https://github.com/fournarin/claymation/tree/main/skills/claymation)** - Make stop-motion clay scenes, loops and games in Three.js
 - **[grayslawson/exile-mcp](https://github.com/grayslawson/exile-mcp/tree/main/skills)** - Five skills for Path of Exile 2 crafting and trade
 - **[yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)** - Create motion graphics, videos, slide decks, and visuals
+- **[gxlarson/splytters](https://github.com/gxlarson/splytters/tree/main/skills/splytters)** - Embedding-based adversarial, overlap, balanced, and curriculum data splits for Python
 
 </details>
 
