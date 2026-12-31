@@ -1955,6 +1955,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[froala/froala-upgrade](https://github.com/froala/froala-skills/tree/master/skills/froala-upgrade)** - Upgrade Froala versions and resolve compatibility issues.
 - **[froala/froala-uploads-and-storage](https://github.com/froala/froala-skills/tree/master/skills/froala-uploads-and-storage)** - Implement secure uploads with server SDKs and cloud storage.
 - **[sao-coding/sightline](https://github.com/sao-coding/sightline/tree/main/skills/sightline)** - Screenshot Windows windows, map coordinates, measure process resources
+- **[kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui/tree/main/plugins/kokonutui/skills/kokonutui)** - Find and install React UI and AI chat components
 
 </details>
 
