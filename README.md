@@ -2142,6 +2142,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)** - Create motion graphics, videos, slide decks, and visuals
 - **[gxlarson/splytters](https://github.com/gxlarson/splytters/tree/main/skills/splytters)** - Embedding-based adversarial, overlap, balanced, and curriculum data splits for Python
 - **[popnow-ai/popnow-skills](https://github.com/popnow-ai/popnow-skills)** - AI video, image, music, and speech generation with USD quotes
+- **[birdeye-so/birdeye-data-ai](https://github.com/birdeye-so/birdeye-data-ai/tree/main/packages/birdeye-skills)** - Official Birdeye Data skills for token and wallet research
 
 </details>
 
