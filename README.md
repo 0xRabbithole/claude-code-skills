@@ -1959,6 +1959,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui/tree/main/plugins/kokonutui/skills/kokonutui)** - Find and install React UI and AI chat components
 - **[aw3703/llm-json-healer](https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer)** - Repair malformed JSON locally in Python or TypeScript
 - **[aw3703/zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard)** - Redact secrets locally before sending model requests
+- **[n24q02m/crg-review-pr](https://github.com/n24q02m/claude-plugins/tree/main/plugins/crg/skills/review-pr)** - Call-graph blast-radius PR review skill using local AST graphs
 
 </details>
 
