@@ -2135,6 +2135,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[KINGSTON-115/pid-tuning](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning)** - Analyze PID response logs and check proposed gain changes
 - **[gnawbit/tabretake](https://github.com/gnawbit/tabretake)** - Records repeatable demo GIFs and vertical videos
 - **[fournarin/claymation](https://github.com/fournarin/claymation/tree/main/skills/claymation)** - Make stop-motion clay scenes, loops and games in Three.js
+- **[grayslawson/exile-mcp](https://github.com/grayslawson/exile-mcp/tree/main/skills)** - Five skills for Path of Exile 2 crafting and trade
 
 </details>
 
