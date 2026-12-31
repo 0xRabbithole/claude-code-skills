@@ -1719,6 +1719,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[saorsa-labs/x0x](https://github.com/saorsa-labs/x0x)** - Lets all your AIs talk to each other
 - **[atharva557/teach-me-everything](https://github.com/atharva557/teach-me-everything)** - Turn any topic or notes into an interactive study book
 - **[Rabbithole-llc/claude-skills](https://github.com/Rabbithole-llc/claude-skills)** - Seven human-in-the-loop business operations skills for Claude and Claude Code
+- **[HopLittleBunny/career-centre](https://github.com/HopLittleBunny/career-centre/tree/main/plugins/claude-career-centre/skills/career-centre)** - Checks job requirements against CV evidence before tailoring applications
 
 </details>
 
