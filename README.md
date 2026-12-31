@@ -1963,6 +1963,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[aw3703/zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard)** - Redact secrets locally before sending model requests
 - **[n24q02m/crg-review-pr](https://github.com/n24q02m/claude-plugins/tree/main/plugins/crg/skills/review-pr)** - Call-graph blast-radius PR review skill using local AST graphs
 - **[vibeview/vibeview-agent](https://github.com/vibeview/skills/tree/main/skills/vibeview-agent)** - Run and test apps on cloud phones and real TVs
+- **[tony-sha/pressplot](https://github.com/tony-sha/pressplot/tree/main/skills/pressplot)** - Zero-dependency SVG charts and multi-chart HTML reports
 
 </details>
 
