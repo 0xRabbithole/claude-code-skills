@@ -1954,6 +1954,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[froala/froala-migrate](https://github.com/froala/froala-skills/tree/master/skills/froala-migrate)** - Migrate existing rich text editor integrations to Froala.
 - **[froala/froala-upgrade](https://github.com/froala/froala-skills/tree/master/skills/froala-upgrade)** - Upgrade Froala versions and resolve compatibility issues.
 - **[froala/froala-uploads-and-storage](https://github.com/froala/froala-skills/tree/master/skills/froala-uploads-and-storage)** - Implement secure uploads with server SDKs and cloud storage.
+- **[sao-coding/sightline](https://github.com/sao-coding/sightline/tree/main/skills/sightline)** - Screenshot Windows windows, map coordinates, measure process resources
 
 </details>
 
